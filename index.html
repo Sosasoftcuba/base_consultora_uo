@@ -226,7 +226,7 @@
         footer { background-color: var(--surface); border-top: 1px solid var(--border); padding: 2rem 0; margin-top: auto; }
         .footer-content { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
         .footer-left { display: flex; align-items: center; gap: 1rem; }
-        .footer-left img { height: 35px; width: auto; }
+        .footer-left img { height: 80px; width: auto; }
         .footer-brand { display: flex; flex-direction: column; line-height: 1.2; }
         .footer-brand-title { font-size: 0.95rem; font-weight: 700; color: var(--primary); }
         .footer-brand-sub { font-size: 0.8rem; color: var(--text-muted); }
@@ -267,6 +267,19 @@
             .pagination { gap: 1rem; }
             .toast { min-width: 90%; max-width: 90%; margin: 0 5%; }
         }
+		
+		.boton-inicio {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.boton-inicio:hover {
+    background-color: #0056b3;
+}
 
         /* --- TELÉFONO EN HORIZONTAL (pantalla corta): header compacto en una fila --- */
         @media (max-height: 500px) and (orientation: landscape) {
@@ -450,6 +463,9 @@
                 <div class="footer-brand">
                     <span class="footer-brand-title">Consultora de Tesis</span>
                     <span class="footer-brand-sub">Facultad Ciencias de la Educación</span>
+				</div>
+				<div class="footer-brand">
+                    <a href="#" class="boton-inicio">  Cambiar Búsqueda ↑</a>
                 </div>
             </div>
             <div class="footer-right">

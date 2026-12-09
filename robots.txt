@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sosasoftcuba.github.io/base_consultora_uo/sitemap.xml

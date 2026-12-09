@@ -1167,9 +1167,8 @@
 
                 itemsPagina.forEach(({ item }) => {
                     const rawSnippet = createSnippet(item.texto, searchTerms, normalizedQuery); 
-                    let fuenteStr = item.fuente || 'Local';
-                    if (!isLocal) { fuenteStr = "Internet"; }
-
+                    let fuenteStr = item.fuente || 'versión Local';
+                    if (!isLocal) { fuenteStr = "Versión Web"; }
                     const card = document.createElement('article');
                     card.className = 'card';
                     
